@@ -160,16 +160,25 @@
         }
         
         .logo {
-            font-size: 1.8rem;
-            font-weight: 700;
-            color: var(--primary);
             display: flex;
             align-items: center;
+            gap: 8px;
+            text-decoration: none;
+            background: linear-gradient(90deg, #0066ff, #ff0000);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-weight: 600;
+            font-size: 24px;
         }
         
-        .logo i {
-            margin-right: 8px;
-            color: var(--secondary);
+        .logo-img {
+            height: 40px;
+            width: 40px;
+            object-fit: cover;
+            border-radius: 50%;
+            padding: 4px;
+            background-color: #f0f0f0;
         }
         
         .nav-links {
@@ -1036,7 +1045,9 @@
     <header>
         <div class="container">
             <nav>
-                <a href="#" class="logo"><i class="fas fa-laptop-code"></i> Waldex Technologies</a>
+                <a href="#" class="logo">
+                    <img src="WhatsApp Image 2025-12-06 at 15.10.15.jpeg" alt="Waldex Technologies" class="logo-img"> Waldex Technologies
+                </a>
                 <ul class="nav-links">
                     <li><a href="#home">Home</a></li>
                     <li><a href="#about">About Us</a></li>
@@ -1110,7 +1121,7 @@
                     </div>
                 </div>
                 <div class="about-image">
-                    <img src="images/hackers-with-hoodies-hacker-group-organization-association_238683-1148.jpg" alt="Waldex Solutions Team">
+                    <img src="hackers-with-hoodies-hacker-group-organization-association_238683-1148.jpg" alt="Waldex Solutions Team">
                 </div>
             </div>
         </div>
@@ -1629,8 +1640,8 @@
                         </div>
                         <div>
                             <h3>Email</h3>
-                            <p>info@waldexsolutions.co.ke</p>
-                            <p>support@waldexsolutions.co.ke</p>
+                            <p>info.waldextechnologies@gmail.com</p>
+                            <p>w.d.walubengo@gmail.com</p>
                         </div>
                     </div>
                     <div class="contact-item">
@@ -1822,7 +1833,7 @@
 
         // ========== GOOGLE SHEETS FORM SUBMISSION ==========
         // ADD YOUR GOOGLE SCRIPT WEB APP URL HERE:
-        const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbya1lwr10y-2zJiNk_5uEzs5irt2BTild7JCuL3E1AYE4DVMXvtPNNteOJgK2JZB3oh/exec';
+        const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbzqRzGS1HKhOsbSHkmzep22tHsD9lQl6hXvw4JotS95nttFzAXgojmEnph2ZUZXKH83/exec';
 
         // Email validation function
         function isValidEmail(email) {
