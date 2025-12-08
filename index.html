@@ -1963,7 +1963,7 @@
 
             const submitBtn = quoteForm.querySelector('button[type="submit"]');
             const originalText = submitBtn.textContent;
-            submitBtn.textContent = 'Sending to Derick...';
+            submitBtn.textContent = 'Sending ...';
             submitBtn.disabled = true;
 
             // Get form data
@@ -2005,7 +2005,7 @@
                 });
 
                 // Show success message
-                showNotification(`✅ Sent to Derick! Check your email (${formData.email}) for confirmation. He'll contact you within 24 hours.`, 'success');
+                showNotification(`✅ Sent to Waldex Team! Check your email (${formData.email}) for confirmation. We'll contact you within 30 minutes.`, 'success');
 
                 // Reset form
                 quoteForm.reset();
@@ -2039,7 +2039,7 @@
 
             } catch (error) {
                 console.error('Form submission error:', error);
-                showNotification('⚠️ Connection issue. Please contact Derick directly: +254 769 718 556', 'error');
+                showNotification('⚠️ Connection issue. Please contact Custmer care desk directly: +254 769 718 556', 'error');
             } finally {
                 submitBtn.textContent = originalText;
                 submitBtn.disabled = false;
@@ -2099,14 +2099,14 @@
                 });
 
                 // Show success message
-                showNotification(`✅ Message sent to Derick! Check ${formData.email} for confirmation.`, 'success');
+                showNotification(`✅ Message sent to Waldex Team! Check ${formData.email} for confirmation.`, 'success');
 
                 // Reset form
                 contactForm.reset();
 
             } catch (error) {
                 console.error('Form submission error:', error);
-                showNotification('⚠️ Send failed. Contact Derick: +254 769 718 556', 'error');
+                showNotification('⚠️ Send failed. Contact Customer care: +254 769 718 556', 'error');
             } finally {
                 submitBtn.textContent = originalText;
                 submitBtn.disabled = false;
@@ -2160,4 +2160,5 @@
 </body>
 
 </html>
+
 
